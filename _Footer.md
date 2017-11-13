@@ -1,1 +1,1 @@
-© 2017 Tripoin,
+© 2017 Tripoin
