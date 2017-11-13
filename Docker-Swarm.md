@@ -7,6 +7,7 @@
 docker swarm init --advertise-addr 10.10.124.169
 ```
 or<br/>
+
 ![dockerswarm](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled2.png)
 * ### Join Swarm Worker on Windows Host
 ```
