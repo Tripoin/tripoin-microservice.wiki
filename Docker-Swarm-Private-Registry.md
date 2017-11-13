@@ -15,7 +15,7 @@ response :
 ```
 {"repositories":[]}
 ```
-* ### Build Images Sample
+* ### Build and Push Images Sample
 ```
 docker build -f Dockerfile -t s201403171-desktop.local:5000/discovery-services .
 ```
