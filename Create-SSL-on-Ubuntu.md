@@ -20,7 +20,11 @@ Find variable [ v3_ca ] :
 > [ v3_ca ]<br/>
 > subjectAltName = DNS:s201403171-desktop.local,IP:127.0.0.1<br/>
 
+![openssl.cnf](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled.png)
+
 execute command :<br/>
 > openssl req -newkey rsa:4096 -nodes -sha256 \
   -keyout domain.key -x509 -days 365 \
   -out domain.crt
+
+![openssl.cnf](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled1.png)
