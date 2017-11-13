@@ -19,7 +19,7 @@ response :
 ```
 docker build -f Dockerfile -t s201403171-desktop.local:5000/discovery-services .
 ```
-![Images](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled5.png)
+![Images](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled7.png)
 ```
 docker push s201403171-desktop.local:5000/discovery-services
 ```
