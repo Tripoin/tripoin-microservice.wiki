@@ -17,4 +17,4 @@ openssl req -newkey rsa:4096 -nodes -sha256 \
   -keyout domain.key -x509 -days 365 \
   -out domain.crt
 ```
-![openssl.cnf](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled1.png)
+![openssl](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled1.png)
