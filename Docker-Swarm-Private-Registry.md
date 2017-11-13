@@ -15,3 +15,21 @@ response :
 ```
 {"repositories":[]}
 ```
+* ### Build Images Sample
+```
+docker build -f Dockerfile -t s201403171-desktop.local:5000/discovery-services .
+```
+![Images](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled5.png)
+```
+docker push s201403171-desktop.local:5000/discovery-services
+```
+![DockerPush](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled6.png)
+
+run test :
+```
+curl https://s201403171-desktop.local:5000/v2/_catalog
+```
+response :
+```
+{"repositories":["discovery-services"]}
+```
