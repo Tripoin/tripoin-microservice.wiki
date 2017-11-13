@@ -1,27 +1,17 @@
-* ### Update Certificates in Ubuntu
+* ### Create Docker Registry as a Container
 ```
-sudo mkdir -p /etc/docker/certs.d/s201403171-desktop.local:5000
-sudo cp domain.crt /etc/docker/certs.d/s201403171-desktop.local:5000/ca.crt
-sudo cp domain.key /etc/docker/certs.d/s201403171-desktop.local:5000/ca.key
-sudo cp domain.key /usr/local/share/ca-certificates
-sudo cp domain.crt /usr/local/share/ca-certificates
-sudo update-ca-certificates
-sudo service docker restart
+docker run --restart unless-stopped -d --name registry -p 5000:5000 \
+ --mount=type=bind,src=/home/s201403171/.docker/machine/certs,dst=/certs \
+ -e REGISTRY_HTTP_ADDR=0.0.0.0:5000 \
+ -e REGISTRY_HTTP_TLS_CERTIFICATE=/certs/domain.crt \
+ -e REGISTRY_HTTP_TLS_KEY=/certs/domain.key \
+ registry:latest
 ```
-* ### Update Certificates in Windows
-> mkdir C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000<br/>
-> copy file domain.crt ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt<br/>
-> copy file domain.key ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.key
-
-Open Docker Settings > Daemon > Switch Basic to Advanced
+run test :
 ```
-{
-  "registry-mirrors": [],
-  "insecure-registries": [
-    "s201403171-desktop.local:5000"
-  ],
-  "debug": true,
-  "experimental": true
-}
+curl https://s201403171-desktop.local:5000/v2/_catalog
 ```
-Restart docker
+response :
+```
+{"repositories":[]}
+```
