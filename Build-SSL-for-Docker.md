@@ -24,7 +24,7 @@ sudo mkdir -p /etc/docker/certs.d/s201403171-desktop.local:5000
 sudo cp domain.crt /etc/docker/certs.d/s201403171-desktop.local:5000/ca.crt
 sudo cp domain.key /usr/local/share/ca-certificates
 sudo cp domain.crt /usr/local/share/ca-certificates
-sudo update-ca-certificates
+sudo update-ca-certificates #or sudo update-ca-certificates --fresh
 sudo service docker restart
 ```
 * ### Update Certificates in Windows
