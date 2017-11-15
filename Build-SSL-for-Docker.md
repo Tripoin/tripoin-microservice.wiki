@@ -29,18 +29,5 @@ sudo service docker restart
 ```
 * ### Update Certificates in Windows
 > mkdir C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000<br/>
-> copy file domain.crt ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt<br/>
-> copy file domain.key ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.key
-
-Open Docker Settings > Daemon > Switch Basic to Advanced
-```
-{
-  "registry-mirrors": [],
-  "insecure-registries": [
-    "s201403171-desktop.local:5000"
-  ],
-  "debug": true,
-  "experimental": true
-}
-```
+> copy file domain.crt ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt
 Restart docker
