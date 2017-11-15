@@ -1,6 +1,6 @@
 * ### Create Docker Registry as a Container
 ```
-docker run --restart unless-stopped -d --name registry -p 5000:5000 \
+docker run --restart unless-stopped -d --name registry -p 5000:5000 --network isolated-bridge \
  --mount=type=bind,src=/home/s201403171/.docker/machine/certs,dst=/certs \
  -e REGISTRY_HTTP_ADDR=0.0.0.0:5000 \
  -e REGISTRY_HTTP_TLS_CERTIFICATE=/certs/domain.crt \
