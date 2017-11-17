@@ -28,6 +28,26 @@ sudo update-ca-certificates --fresh
 sudo service docker restart
 ```
 * ### Update Certificates in Windows
+_Optional if using hostname.local_
+> add C:\Windows\System32\drivers\etc\hosts
+```
+127.0.0.1		localhost			#localhost
+10.10.124.166		s201403171-desktop.local	#s201403171 LAN enp4s0
+10.10.124.169		s201403171-desktop.local	#s201403171 LAN enp3s0
+192.168.0.112		s201403171-desktop.local	#s201403171 wifi
+```
 > mkdir C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000<br/>
-> copy file domain.crt ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt
+> copy file domain.crt ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt<br/>
+
+Open Docker Settings > Daemon > Click Basic to Advanced
+```
+{
+  "registry-mirrors": [],
+  "insecure-registries": [
+    "s201403171-desktop.local:5000"
+  ],
+  "debug": true,
+  "experimental": true
+}
+```
 Restart docker
