@@ -29,7 +29,7 @@ sudo service docker restart
 ```
 * ### Update Certificates in Windows
 _Optional if using hostname.local_
-> add C:\Windows\System32\drivers\etc\hosts
+> edit C:\Windows\System32\drivers\etc\hosts
 ```
 127.0.0.1		localhost			#localhost
 10.10.124.166		s201403171-desktop.local	#s201403171 LAN enp4s0
