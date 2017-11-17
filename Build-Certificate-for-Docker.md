@@ -2,7 +2,7 @@
 > 1. swarm manager : host=s201403171-desktop.local, ip=10.10.124.169, ethernet=enp3s0, os=Ubuntu 16.04 LTS<br/>
 > 2. swarm worker : host=s201403171, os=Windows 10 Pro
 #
-* ### Create SSL on : /home/s201403171/.docker/machine/certs
+* ### Create SSL at : /home/s201403171/.docker/machine/certs
 ```
 sudo nano /etc/ssl/openssl.cnf
 ```
@@ -22,7 +22,7 @@ openssl req -newkey rsa:4096 -nodes -sha256 \
   -out domain.crt
 ```
 ![openssl](https://raw.githubusercontent.com/Tripoin/tripoin-microservice/master/tripoin-resources/tripoin-images/Untitled1.png)
-* ### Update Certificates in Ubuntu
+* ### Update Certificates on Ubuntu
 ```
 sudo mkdir -p /etc/docker/certs.d/s201403171-desktop.local:5000
 sudo cp domain.crt /etc/docker/certs.d/s201403171-desktop.local:5000/ca.crt
@@ -31,7 +31,7 @@ sudo cp domain.crt /usr/local/share/ca-certificates
 sudo update-ca-certificates --fresh
 sudo service docker restart
 ```
-* ### Update Certificates in Windows
+* ### Update Certificates on Windows
 _Optional if using hostname.local_
 > edit C:\Windows\System32\drivers\etc\hosts
 ```
