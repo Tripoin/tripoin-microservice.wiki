@@ -41,7 +41,7 @@ _Optional if using hostname.local_
 192.168.0.112		s201403171-desktop.local	#s201403171 wifi
 ```
 > mkdir C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000<br/>
-> copy file domain.crt ke C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt<br/>
+> copy file domain.crt to C:\ProgramData\Docker\certs.d\s201403171-desktop.local5000\ca.crt<br/>
 
 Open Docker Settings > Daemon > Click Basic to Advanced
 ```
